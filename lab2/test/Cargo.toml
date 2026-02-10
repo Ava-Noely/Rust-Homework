@@ -1,0 +1,10 @@
+[package]
+name = "test"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+egui_graphs = { path = "../.." }
+egui = "0.31"
+eframe = "0.31"
+petgraph = "0.8"
